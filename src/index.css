@@ -1,0 +1,13 @@
+@import "tailwindcss";
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+::selection{
+    color: rgb(232, 132, 47);
+}
+.backside{
+    background-color: #64748b; /* Fallback for old browsers */
+  background-image: linear-gradient(to right, #64748b, #1e293b);
+}
